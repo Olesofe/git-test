@@ -3,8 +3,10 @@ def result(a,b,c):
        return a + b
     elif c == "-":
        return a - b
+    elif c == "*":
+       return a * b
     else:
-       return "Operator can be only + or -"
+       return "Operator can be only + or - or *"
     
 
 
